@@ -48,4 +48,3 @@ async function addToWatchlist(movieId, title, poster) {
 //here now doing rating thing
 
 const watchlistDiv = document.getElementById("watchlist");
-const USER_ID = "PUT_REAL_USER_ID_HERE"
